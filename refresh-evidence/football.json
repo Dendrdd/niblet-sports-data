@@ -7,9 +7,9 @@
     {
       "source": "https://api.collegefootballdata.com/games",
       "bytes": 2916880,
-      "sha256": "04c1190c9a6391d9829d0baf26773164245dfa5924d96b7a694adac2d1049a37",
+      "sha256": "e0914bb69b54e6ad334070904e1e7bada382a39721cae5c52814bb9f5d8b0c2e",
       "last_modified": null,
-      "etag": "W/\"2c8210-s7I80SJWG1qUXo5j2T3KqTAUcOU\""
+      "etag": "W/\"2c8210-hsFSwT+cbDCWnRXZrzl7Lvnc5oU\""
     }
   ]
 }
