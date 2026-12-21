@@ -85,6 +85,9 @@ def refresh(family,today,live,source,out):
   # All metrics validated before fresh family files replace the cache. A failed family never overwrites.
   for f in files:
    tmp=out/(f.name+'.tmp');shutil.copyfile(f,tmp);tmp.replace(out/f.name)
+  if live and family in ('college', 'football'):
+   from college_metrics import merge_one
+   merge_one(inputs, out, today, family)
   # Data provenance contains no key or raw source records.
   proof={'family':family,'checked_date':today.isoformat(),'fixture':not live,'files':len(files),'input_evidence':evidence}
   e=out.parent/'refresh-evidence';e.mkdir(exist_ok=True)
