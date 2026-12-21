@@ -1,2 +1,7 @@
-# niblet-sports-data
-Derived college sports summary cards, refreshed daily. No raw data, secrets, or Niblet submissions.
+# College sports summary cards
+
+Derived, independently calculated season-to-date team rankings for ten privately prepared Niblet apps. These files are the compact display cards (not API data or a substitute for the source API). No Niblet apps have been submitted, and there is no affiliation with the leagues or data provider.
+
+Data provided by CollegeFootballData.com and CollegeBasketballData.com (Rad Sports Analytics LLC); see [Terms of Use](https://collegefootballdata.com/terms). Only derived scores, ranks, averages and selected summaries are published; no raw game records or API key. The personal API key is held only in the repository Actions secret `CFBD_API_KEY`; do not embed it in code or share it. The daily workflow downloads completed regular-season games server-side, computes ten cards, and atomically updates validated family files; the source API's free 1,000 shared monthly calls are sufficient for the planned once-daily schedule. Do not run repeatedly. Status dates distinguish cache age from most recent completed game. Football covers FBS; hoops covers men's D1 teams with at least five recorded games. Opponent games can include lower divisions. The app checks feed age and shows a stale notice when needed. Season-based statistics are not live play-by-play, and are not official league standings.
+
+A refresh failure retains the last validated family; raw source responses exist only in the runner's private temporary folder. Only ten college feeds are authorized now; other sport families stay disabled. `refresh-evidence/` stores source host, byte count, hash and date, not raw API data.

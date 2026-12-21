@@ -1,0 +1,50 @@
+{
+  "family": "college",
+  "checked_date": "2026-12-21",
+  "fixture": false,
+  "files": 5,
+  "input_evidence": [
+    {
+      "source": "https://api.collegebasketballdata.com/games",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "last_modified": null,
+      "etag": "W/\"2-l9Fw4VUO7kr8CvBlt4zaMCqXZ0w\""
+    },
+    {
+      "source": "https://api.collegebasketballdata.com/games",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "last_modified": null,
+      "etag": "W/\"2-l9Fw4VUO7kr8CvBlt4zaMCqXZ0w\""
+    },
+    {
+      "source": "https://api.collegebasketballdata.com/games",
+      "bytes": 491590,
+      "sha256": "2b3e33f30a896a1abf0ce2a58f8a24461b8529b738b94f51daac3b5e266be7a6",
+      "last_modified": null,
+      "etag": "W/\"78046-RR7q8wWRkcfCRaXK9+cotevucIs\""
+    },
+    {
+      "source": "https://api.collegebasketballdata.com/games",
+      "bytes": 648121,
+      "sha256": "620e0a989a87b5af19d40eae346c67fd14c87ef8e8b4c992d89a973112441055",
+      "last_modified": null,
+      "etag": "W/\"9e3b9-Jq4BvkZXIR1UbBrhxNspdtoxYhc\""
+    },
+    {
+      "source": "https://api.collegebasketballdata.com/games",
+      "bytes": 547705,
+      "sha256": "2649de79fa02e1b1adae8b2fe1efca86291022d3c96a1e177450695395b29f5f",
+      "last_modified": null,
+      "etag": "W/\"85b79-9rMuJRALHWJBYeSQrF3h+65gNfk\""
+    },
+    {
+      "source": "https://api.collegebasketballdata.com/games",
+      "bytes": 440933,
+      "sha256": "7be37572b296302257615e3c552b71d9e557e929c7007fd9fa2b750b3075e036",
+      "last_modified": null,
+      "etag": "W/\"6ba65-d9+pHeOqno15uMp0YzvnKoYa3DI\""
+    }
+  ]
+}

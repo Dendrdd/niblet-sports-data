@@ -1,0 +1,15 @@
+{
+  "family": "football",
+  "checked_date": "2026-12-21",
+  "fixture": false,
+  "files": 5,
+  "input_evidence": [
+    {
+      "source": "https://api.collegefootballdata.com/games",
+      "bytes": 2916880,
+      "sha256": "19c64dbded9b4276dafafc702769c408bb2d77cc66d01c8d6971306dc79151fb",
+      "last_modified": null,
+      "etag": "W/\"2c8210-hXUZHk21PmsYOnHF1/csVXSeRT4\""
+    }
+  ]
+}

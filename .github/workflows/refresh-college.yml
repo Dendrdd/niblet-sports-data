@@ -1,0 +1,34 @@
+name: Refresh college sports summaries
+on:
+  schedule:
+    - cron: '23 10 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: college-sports-cache
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Refresh both college sports from shared key
+        env:
+          CFBD_API_KEY: ${{ secrets.CFBD_API_KEY }}
+        run: |
+          set +e
+          result=0
+          for family in football college; do
+            python refresh.py --family "$family" --live || result=1
+          done
+          git config user.name "sports-cache-bot"
+          git config user.email "sports-cache-bot@users.noreply.github.com"
+          git add feed refresh-evidence
+          if ! git diff --cached --quiet; then git commit -m "Refresh derived college sports summaries" && git push || result=1; fi
+          exit "$result"
