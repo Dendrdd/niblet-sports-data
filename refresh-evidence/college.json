@@ -1,6 +1,6 @@
 {
   "family": "college",
-  "checked_date": "2026-12-21",
+  "checked_date": "2026-12-22",
   "fixture": false,
   "files": 5,
   "input_evidence": [
@@ -41,10 +41,10 @@
     },
     {
       "source": "https://api.collegebasketballdata.com/games",
-      "bytes": 440970,
-      "sha256": "5a5719077d8d36152078b6d49b4589af0bf5d8db48f06e3cafa6ea26d0f93929",
+      "bytes": 505472,
+      "sha256": "6a76b3ec078c675e3bf34edba2da3ce995353adfd8a978a8f78fa61b668ba55e",
       "last_modified": null,
-      "etag": "W/\"6ba8a-9dBgzEwWatqAcnSyxxjGLTLjLI0\""
+      "etag": "W/\"7b680-6kdAmmzNAEtFtIv9Lw+0L2hxPt4\""
     }
   ]
 }
