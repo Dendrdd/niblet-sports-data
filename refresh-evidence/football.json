@@ -1,15 +1,15 @@
 {
   "family": "football",
-  "checked_date": "2026-12-31",
+  "checked_date": "2027-01-01",
   "fixture": false,
   "files": 5,
   "input_evidence": [
     {
       "source": "https://api.collegefootballdata.com/games",
       "bytes": 2916880,
-      "sha256": "af9d591def1ab35b458e2031e01b024f1c9e198711b593a67edff83caa7d78d9",
+      "sha256": "6ac7df1bbfd4d63efc8fe5b463cf59f88697a3c8a3dde3ea711548e4292cca66",
       "last_modified": null,
-      "etag": "W/\"2c8210-IyfjjE2gmpnAeAsev9BZyEvXubk\""
+      "etag": "W/\"2c8210-59KJTcngc11uedaKtE3QaFZqqJE\""
     }
   ]
 }
